@@ -5,15 +5,16 @@
 Manufacturing & OT Engineering | Cybersecurity | Cloud Security
 </h3>
 
-<a href="https://linkedin.com/in/wilson-wan-59074a205">
-  <img src="https://img.shields.io/badge/LinkedIn-Wilson%20Wan-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
-</a>
+
 
 <p align="center">
   <i>Bridging industrial engineering, information technology, and cybersecurity.</i>
 </p>
 
 <p align="center">
+  <a href="https://linkedin.com/in/wilson-wan-59074a205">
+  <img src="https://img.shields.io/badge/LinkedIn-Wilson%20Wan-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
+</a>
   <img src="https://img.shields.io/badge/Cybersecurity-0078D4?style=flat-square" />
   <img src="https://img.shields.io/badge/Cloud%20Security-FF9900?style=flat-square" />
   <img src="https://img.shields.io/badge/IAM-2E8B57?style=flat-square" />
